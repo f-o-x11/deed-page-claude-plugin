@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "deed-page",
   "displayName": "deed.page",
-  "version": "1.19.0",
-  "description": "Publish HTML, CSS, JavaScript and other static files to a permanent HTTPS URL at <slug>.deed.page, with no account. Update, roll back, list, attach custom domains, read visit counts and delete sites with the owner token from the first publish.",
+  "version": "1.20.0",
+  "description": "Publish HTML, CSS, JavaScript and other static files to a permanent HTTPS URL at <slug>.deed.page, with no account. Update, roll back, list, check, buy and connect custom domains, read visit counts and delete sites with the owner token from the first publish.",
   "author": {
     "name": "Avatar 8 LLC",
     "email": "ops@avatar33.com",
