@@ -6,7 +6,7 @@ deed.page publishes HTML, CSS, JavaScript and other static files to a live websi
 
 ## What this plugin contains
 
-- **MCP server** (`.mcp.json`): the hosted deed.page server at `https://deed.page/mcp/claude` (Streamable HTTP, no sign-in). It provides 25 tools to publish, update, list, restore, analyze and delete sites, attach custom domains, and manage webhooks and owner tokens.
+- **MCP server** (`.mcp.json`): the hosted deed.page server at `https://deed.page/mcp/claude` (Streamable HTTP, no sign-in). It provides 28 tools to publish, update, list, restore, analyze and delete sites, check, buy and connect custom domains, and manage webhooks and owner tokens.
 - **Skill** `publish-with-deed-page` (`skills/publish-with-deed-page/SKILL.md`): tells Claude how to build and publish files, keep the owner token, and change or delete a site later.
 
 ## What it runs, sends and stores
